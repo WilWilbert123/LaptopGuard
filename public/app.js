@@ -4,7 +4,7 @@
  * process inspection, and safe Windows Firewall management.
  */
 
-// Application State
+// Application State hehe
 const state = {
   authToken: '',
   isPaused: false,
