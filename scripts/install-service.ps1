@@ -15,7 +15,7 @@ Write-Host "====================================================" -ForegroundCol
 Write-Host "Project directory: $ProjectRoot"
 Write-Host "Entrypoint: $ServerScript"
 
-# 1. Verify Node.js is installed
+# 1. Verify Node.js is installed hehe
 $NodePath = (Get-Command node.exe -ErrorAction SilentlyContinue).Source
 if (-not $NodePath) {
     Write-Host "[ERROR] Node.js is not found in PATH! Please install Node.js LTS first." -ForegroundColor Red
