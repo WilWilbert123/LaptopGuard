@@ -21,7 +21,7 @@ dotnet publish $AppProject -c Release -r win-x64 --self-contained true -p:Publis
 if ($LASTEXITCODE -ne 0) { throw "dotnet publish failed!" }
 Write-Host "[OK] Guardian.exe compiled successfully." -ForegroundColor Green
 
-# 2. Prepare Staging Directory
+# 2. Prepare Staging Directory hehe
 Write-Host "[2/5] Preparing staging directory..." -ForegroundColor White
 $StagingDir = Join-Path $ProjectRoot "dist\staging"
 if (Test-Path $StagingDir) { Remove-Item -Path $StagingDir -Recurse -Force }
